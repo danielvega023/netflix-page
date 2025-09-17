@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="shortcut icon" href="img/download-removebg-preview.png">
+</head>
+<body>
+    <main>
+        <header>
+            <a href="#" class="logo"><img src="img/logonetflix.png" alt="logo netflix"></a>
+            <ul class="navigation">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Latest</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+            <div class="search">
+                <input type="text" placeholder="search">
+                <button class="btnbuscar"><span class="material-icons">search</span></button>
+            </div>
+            
+        </header>
+        <section class="banner">
+            <img src="img/personaje2.jpeg" alt="personaje" class="bg"/>
+            <span class="sombraimg"></span>
+            <div class="content">
+                 <img src="img/blackmirrortitle.png" class="movietitle" alt="">
+                <h4>
+                    <span>2011</span>
+                    <span><i>16+</i></span>
+                    <span>7 Temporadas</span>
+                    <span>Serie</span>
+                </h4> 
+                <p>
+                    Esta surrealista serie de antología repleta de historias retorcidas muestra los peores rasgos de la humanidad, sus grandes innovaciones y mucho más.
+                </p>
+                <div class="buttons">
+                    <a href="#">Play</a>
+                    <a href="">My List</a>
+                </div>
+            </div>
+            <a href="#" class="play" onclick="togglevideo();" ><img src="img/images-removebg-preview.png" >watch trailer</a>
+        </section>
+        <section class="trailer">
+            <video src="img/trailer.mp4" controls="true" ></video>
+            <img src="img/close-150192_1280.png" class="close"  onclick="togglevideo();" >
+        </section>
+    </main>
+    <script>
+        function togglevideo(){
+            const trailer= document.querySelector(".trailer");
+            const video= document.querySelector("video");
+            trailer.classList.toggle("active");
+            video.currentTime=0;
+            video.pause();
+        }
+        
+    </script>
+</body>
+</html>
